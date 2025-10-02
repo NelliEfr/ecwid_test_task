@@ -1,0 +1,70 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  display: flex;
+  justify-content: end;
+}
+
+.link {
+  color: #334155;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 10px;
+  transition: background 150ms ease;
+}
+
+.link:hover {
+  background: #f1f5f9;
+}
+
+.active {
+  color: #0f172a;
+  font-weight: 700;
+  background: #e2e8f0;
+  border-radius: 10px;
+  padding: 6px 10px;
+}
+
+.link,
+.active {
+  position: relative; 
+}
+
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  color: #fff;
+
+  background: #10b981;         
+  box-shadow: 0 0 0 2px #fff;   
+}
+
+.active .badge {
+  top: -7px;
+  right: -9px;
+}

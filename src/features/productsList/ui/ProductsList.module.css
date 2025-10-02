@@ -1,0 +1,64 @@
+.container {
+    padding: 12px 0;
+    display: grid;
+    gap: 12px;
+}
+  
+.title {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.3;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    color: #0f172a;
+}
+  
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+    align-items: stretch;
+}
+
+.cardLink { 
+    text-decoration: none; 
+    color: inherit; 
+    display: block; 
+}
+
+  
+@media (min-width: 768px) {
+    .grid {
+      gap: 20px;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+}
+  
+.loading {
+    padding: 24px 0;
+    color: #64748b;
+    font-size: 14px;
+}
+  
+.empty {
+    padding: 24px 0;
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+    border: 1px dashed #e2e8f0;
+    border-radius: 12px;
+}
+  
+.cardWrap { 
+    position: relative; 
+}
+
+.overlay {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  border-radius: 10px;
+  padding: 4px;
+}
